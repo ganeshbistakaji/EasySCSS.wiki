@@ -15,6 +15,6 @@ To use EasySCSS in your project, follow these simple steps:
 3. Import EasySCSS at the beginning of your .scss file:
 
    ```scss
-   @import "EasySCSS/main";
+   @import "EasySCSS/easyscss/main";
    ```
 
