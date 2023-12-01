@@ -1,1 +1,1 @@
-Welcome to the EasySCSS wiki!
+Table of contents
