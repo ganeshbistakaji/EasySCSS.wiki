@@ -8,6 +8,7 @@ To create a button with EasySCSS, follow these steps:
    <button class="es_button">Click me</button>
    ```
 
+
 2. In your SCSS file, select the .es_button class:
 
    ```scss
@@ -16,13 +17,15 @@ To create a button with EasySCSS, follow these steps:
    }
    ```
 
+
 3. Now, you can choose from different button sizes (s, m, lg, xl) and apply custom styles using the mixin. The order of arguments is:
 
-"width | height | font-size | font-weight | background-color | color | padding horizontal | padding vertical | border-width | border-color | border-style | border-radius | outline"
+   "width | height | font-size | font-weight | background-color | color | padding horizontal | padding vertical | border-width | border-color | border- 
+   style | border-radius | outline"
 
-Use units like px, rem, em, or % for measurements.
+   Use units like px, rem, em, or % for measurements.
 
-Example for a medium-sized button:
+   Example for a medium-sized button:
 
    ```scss
    .es_button {
@@ -31,7 +34,8 @@ Example for a medium-sized button:
    ```
    You can customize these values based on your design requirements.
 
-3. For hover effects, use the corresponding hover mixin:
+
+4. For hover effects, use the corresponding hover mixin:
 
    ```scss
    .es_button:hover {
@@ -50,5 +54,6 @@ Example for a medium-sized button:
       }
    }
    ```
+
 
 The hover effect changes the background to ```transparent``` and the text color to ```#ce679a```.
