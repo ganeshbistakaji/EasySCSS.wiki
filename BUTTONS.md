@@ -27,7 +27,7 @@ To create a button with EasySCSS, follow these steps:
 
    Use units like ```px, rem, em, or %``` for measurements.
 
-   pass ```null``` if you want default style for some specific argument. But if you want completely default style then do not pass any argument
+   pass ```null``` if you want default style for some specific argument. But if you want completely default style then do not pass any argument or pass the variable directly for a specific value for example hyperlink($font-size: 20px);. View the list of variables [here]()
 
    Example for a medium-sized button:
 
@@ -44,7 +44,6 @@ To create a button with EasySCSS, follow these steps:
    ```scss
    .es_button:hover {
         @include button_hover_m();
-        // Add your own transition property
    }
    ```
 
