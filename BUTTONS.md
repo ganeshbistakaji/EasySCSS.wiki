@@ -25,6 +25,8 @@ To create a button with EasySCSS, follow these steps:
 
    Use units like px, rem, em, or % for measurements.
 
+   pass ```null``` if you want default style for some specific argument. But if you want completely default style then do not pass any argument
+
    Example for a medium-sized button:
 
    ```scss
