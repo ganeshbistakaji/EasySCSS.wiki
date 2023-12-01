@@ -1,7 +1,7 @@
 
 # EasySCSS
 
-![EasySCSS Logo](logo.png)
+![EasySCSS Logo](https://github.com/ganeshbistakaji/EasySCSS/blob/main/logo.png)
 
 ## Description
 
