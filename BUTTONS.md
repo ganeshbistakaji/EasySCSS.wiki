@@ -20,8 +20,9 @@ To create a button with EasySCSS, follow these steps:
 
 3. Now, you can choose from different button sizes (s, m, lg, xl) and apply custom styles using the mixin. The order of arguments is:
 
-   ```width | height | font-size | font-weight | background-color | color | padding horizontal | padding vertical | border-width | border-color | border- 
-   style | border-radius | outline```
+   ```
+width | height | font-size | font-weight | background-color | color | padding horizontal | padding vertical | border-width | border-color | border- style | border-radius | outline
+```
 
    Use units like ```px, rem, em, or %``` for measurements.
 
