@@ -2,4 +2,4 @@
 
 - [HOW TO USE](https://github.com/ganeshbistakaji/EasySCSS/wiki/HOW-TO-USE)
 
-- [BUTTON](https://github.com/ganeshbistakaji/EasySCSS/wiki/BUTTONS)
+- [BUTTONS](https://github.com/ganeshbistakaji/EasySCSS/wiki/BUTTONS)
