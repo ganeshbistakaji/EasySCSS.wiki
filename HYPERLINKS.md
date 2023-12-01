@@ -26,7 +26,7 @@ To create a hyperlink with EasySCSS, follow these steps:
 
    Use units like ```px, rem, em, or %``` for measurements.
 
-   pass ```null``` if you want default style for some specific argument. But if you want completely default style then do not pass any argument or pass the variable directly for a specific value for example hyperlink($font-size: 20px);. View the list of variables [here]() .
+   pass ```null``` if you want default style for some specific argument. But if you want completely default style then do not pass any argument or pass the variable directly for a specific value for example hyperlink($font-size: 20px);. View the list of variables [here](https://github.com/ganeshbistakaji/EasySCSS/wiki/VARIABLES) .
 
    Example for a hyperlink:
 
