@@ -39,6 +39,7 @@
    $font-size // FONT SIZE PROPERTY
    $font-weight // FONT WEIGHT PROPERTY
    $color // COLOR PROPERTY
+   $text-decor // TEXT DECORATION PROPERTY
    ```
 
 
