@@ -8,4 +8,8 @@
 
 - [HYPERLINKS](https://github.com/ganeshbistakaji/EasySCSS/wiki/HYPERLINKS)
 
+- [FORMS](https://github.com/ganeshbistakaji/EasySCSS/wiki/FORMS)
+
 - [VARIABLES](https://github.com/ganeshbistakaji/EasySCSS/wiki/VARIABLES)
+
+- [MIXINS](https://github.com/ganeshbistakaji/EasySCSS/wiki/MIXINS)
