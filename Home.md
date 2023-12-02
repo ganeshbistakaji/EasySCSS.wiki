@@ -1,5 +1,7 @@
 # Table of contents
 
+## EasySCSS is still under development. If you want to contribute please contact @thatcrazybush on discord
+
 
 - [INTRODUCTION](https://github.com/ganeshbistakaji/EasySCSS/wiki/INTRODUCTION)
 
