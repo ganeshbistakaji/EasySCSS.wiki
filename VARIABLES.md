@@ -1,4 +1,4 @@
-# VARIABLES IN EasySCSS
+# Variables In EasySCSS
 
 
 ## AREA
