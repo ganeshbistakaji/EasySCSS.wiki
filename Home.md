@@ -11,6 +11,8 @@
 
 - [FORMS](https://github.com/ganeshbistakaji/EasySCSS/wiki/FORMS)
 
+- [NAVBAR](https://github.com/ganeshbistakaji/EasySCSS/wiki/NAVBAR)
+
 - [VARIABLES](https://github.com/ganeshbistakaji/EasySCSS/wiki/VARIABLES)
 
 - [MIXINS](https://github.com/ganeshbistakaji/EasySCSS/wiki/MIXINS)
