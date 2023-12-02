@@ -9,4 +9,4 @@ EasySCSS is a library designed to simplify SCSS development, making it easier an
 
 If you want to pass a single specific argument then you pass it using variable.
 
-[Variable Lists]()
+[Variable Lists](https://github.com/ganeshbistakaji/EasySCSS/wiki/VARIABLES)
