@@ -32,3 +32,8 @@
    @include input_hover_lg(arguments); // HOVER FOR LARGE SIZED INPUT FORM
    @include input_hover_xl(arguments); // HOVER FOR EXTRA LARGE SIZED INPUT FORM
    ```
+
+## [NAVBAR](https://github.com/ganeshbistakaji/EasySCSS/wiki/NAVBAR)
+   ```scss
+   @include navbar(arguments); // Navbar
+   ```
