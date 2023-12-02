@@ -70,27 +70,27 @@ Navbar has different variables than compared to other mixins:
 
 ## Navbar Variables
 ```scss
-   $nav_width // IT IS FOR THE WIDTH OF THE NAVBAR
-   $nav_height // IT IS FOR THE HEIGHT OF THE NAVBAR
-   $bg-color // IT IS FOR THE BACKGROUND COLOR OF THE NAVBAR
+   $nav_width // It is for the width of the navbar
+   $nav_height // It is for the height of the navbar
+   $bg-color // It is for the background color of the navbar
 
-   $logo-font-size // IT IS FOR THE FONT SIZE OF THE LOGO OF THE NAVBAR
-   $logo-font-weight // IT IS FOR THE FONT WEIGHT OF THE LOGO OF THE NAVBAR
-   $logo-color // IT IS FOR THE COLOR OF THE LOGO OF THE NAVBAR
-   $logo-pd-hori // IT IS FOR THE PADDING LEFT AND RIGHT OF THE LOGO OF THE NAVBAR
-   $logo-pd-vert // IT IS FOR THE PADDING TOP AND BOTTOM OF THE LOGO OF THE NAVBAR
+   $logo-font-size // It is for the font size of the logo of the navbar
+   $logo-font-weight // It is for the FONT WEIGHT of the logo of the navbar
+   $logo-color // It is for the color of the logo of the logo of the navbar
+   $logo-pd-hori // It is for the padding left and right of the logo of the navbar
+   $logo-pd-vert // It is for the padding top and bottom of the logo of the navbar
 
-   $item-font-size // IT IS FOR THE FONT SIZE FOR THE NAVBAR BUTTONS
-   $item-font-weight // IT IS FOR THE FONT WEIGHT FOR THE NAVBAR BUTTONS
-   $item-color // IT IS FOR THE COLOR FOR THE NAVBAR BUTTONS
-   $item-pd-hori // IT IS FOR THE PADDING LEFT AND RIGHT FOR THE NAVBAR BUTTONS
-   $item-pd-vert // IT IS FOR THE PADDING TOP AND BOTTOM FOR THE NAVBAR BUTTONS
-   $item-text-decor // IT IS FOR THE TEXT DECORATION FOR THE NAVBAR BUTTONS
-   $item-hover-bg // IT IS FOR THE BACKGROUND COLOR ON HOVER FOR THE NAVBAR BUTTONS
+   $item-font-size // It is for the font size for the navbar buttons
+   $item-font-weight // It is for the font weight for the navbar buttons
+   $item-color // It is for the color for the navbar buttons
+   $item-pd-hori // It is for the padding left and right for the navbar buttons
+   $item-pd-vert // It is for the padding top and bottom for the navbar buttons
+   $item-text-decor // It is for the text decoration for the navbar buttons
+   $item-hover-bg // It is for the background color on hover for the navbar buttons
 
-   $rp-menu-hover-bg // IT IS FOR THE BACKGROUND COLOR FOR THE HAMBURGER MENU
-   $rp-menu-thickness // IT IS FOR THE THICKNESS OF THE HAMBURGER MENU
-   $rp-menu-color // IT IS FOR THE COLOR OF THE HAMBURGER MENU
-   $rp-menu-active-bg // IT IS FOR THE BACKGROUND COLOR FOR THE HAMBURGER MENU WHEN ITS ACTIVE
+   $rp-menu-hover-bg // It is for the background color of the hamburger menu
+   $rp-menu-thickness // It is for the thickness for the hamburger menu
+   $rp-menu-color // It is for the color of the hamburger menu
+   $rp-menu-active-bg // It is for the background color for the hamburger menu when it's active
 
-   $rp-dropdown-bg // IT IS FOR THE BACKGROUND COLOR OF THE DROPDOWN LIST OF NAVBAR LINKS
+   $rp-dropdown-bg // It is for the background color of the dropdown list of navbar links
