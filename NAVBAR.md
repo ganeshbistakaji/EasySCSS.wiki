@@ -47,7 +47,7 @@ To create a navbar with EasySCSS, follow these steps:
 3. The order of arguments is:
 
    ```
-   navbar width | navbar heigh | navbar background color | logo font size | logo font weight | logo color | logo padding horizontal | logo padding verticle | navbar link font size | navbar link font weight | navbar link color | navbar link padding horizontal | navbar link padding verticle | navbar link text decoration | navbar link background color hover | menu hover background color | menu thickness | menu color | menu active background color | dropdown background color
+   navbar width | navbar height | navbar background color | logo font size | logo font weight | logo color | logo padding horizontal | logo padding verticle | navbar link font size | navbar link font weight | navbar link color | navbar link padding horizontal | navbar link padding verticle | navbar link text decoration | navbar link background color hover | menu hover background color | menu thickness | menu color | menu active background color | dropdown background color
    ```
 
    Use units like ```px, rem, em, or %``` for measurements.
