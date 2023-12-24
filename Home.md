@@ -15,6 +15,8 @@ EasySCSS is still under development. If you want to contribute please contact @t
 
 - [NAVBAR](https://github.com/ganeshbistakaji/EasySCSS/wiki/NAVBAR)
 
+- [FLEXBOX](https://github.com/ganeshbistakaji/EasySCSS/wiki/FLEXBOX)
+
 - [VARIABLES](https://github.com/ganeshbistakaji/EasySCSS/wiki/VARIABLES)
 
 - [MIXINS](https://github.com/ganeshbistakaji/EasySCSS/wiki/MIXINS)
