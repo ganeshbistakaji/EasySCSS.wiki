@@ -37,3 +37,8 @@
    ```scss
    @include navbar(arguments); // Navbar
    ```
+
+## [FLEXBOX](https://github.com/ganeshbistakaji/EasySCSS/wiki/FLEXBOX)
+   ```scss
+   @include flexbox(arguments); // Flexbox
+   ```
