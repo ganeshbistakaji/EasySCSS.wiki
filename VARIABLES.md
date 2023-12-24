@@ -43,6 +43,21 @@
    ```
 
 
+## FLEXBOX
+   ```scss
+   $flx-direction // Flex direction property
+   $flx-wrap // Flex wrap property
+   $flx-grow // Flex Grow property
+   $flx-shrink // Flex shrink property
+   $aln-items // Align items property
+   $jst-ctn // Justify content property
+   $row-gp // Row gap property
+   $col-gp // Column Gap property
+
+   // mention container width and heigh by yourself for flexbox to work properly
+   ```
+
+
 ## MISC
    ```scss
    $outline // Outline property
